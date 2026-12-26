@@ -1,0 +1,10 @@
+---
+package: com.voxivoid.recipelab
+name: Recipe Lab CN
+author: jcx396905-gif
+desc: Chinese localization of Recipe Lab. Original and CN use the same package name but different signatures and cannot be installed side by side or over each other.
+homepage: https://github.com/jcx396905-gif/recipe-lab-sony-pmca-cn
+release:
+  type: github
+  user: jcx396905-gif
+  repo: recipe-lab-sony-pmca-cn
